@@ -1,0 +1,19 @@
+{
+  "kc": 3.14,
+  "ti_min": 1.0,
+  "td_min": 0.03,
+  "unstable_eigenvalue": 2.83,
+  "no_control_peak_k": 466.0,
+  "pid_iae": 4.14,
+  "pid_peak": 1.55,
+  "pid_worst": 2.63,
+  "pid_travel": 189.64,
+  "ff_iae": 3.05,
+  "ff_peak": 0.13,
+  "ff_worst": 1.35,
+  "ff_travel": 186.87,
+  "mpc_iae": 1.72,
+  "mpc_peak": 0.16,
+  "mpc_worst": 0.59,
+  "mpc_travel": 206.2
+}

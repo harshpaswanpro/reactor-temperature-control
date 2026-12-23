@@ -1,0 +1,5 @@
+,iae,peak_after_upset,coolant_travel,worst_peak_in_25_trials
+No control,550.98,116.02,0.0,
+PID,4.14,1.55,189.64,2.63
+PID + feedforward,3.05,0.13,186.87,1.35
+Predictive (MPC),1.72,0.16,206.2,0.59
